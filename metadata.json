@@ -1,0 +1,7 @@
+{
+  "name": "TechFix AI",
+  "description": "A high-performance IT support application for diagnosing and solving computer and mobile issues using Gemini's multimodal intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
